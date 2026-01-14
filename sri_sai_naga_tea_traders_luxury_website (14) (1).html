@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sri Sai Naga Tea Traders | Premium Tea & Coffee</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#0b0b0b;color:#f5f5f5;line-height:1.6}
+
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:1rem 3rem;background:rgba(0,0,0,.9);z-index:999}
+nav img{height:55px}
+nav a{color:#f5f5f5;margin-left:2rem;text-decoration:none;position:relative}
+nav a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:#c9a24d;transition:.3s}
+nav a:hover::after{width:100%}
+
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('coffee-hero.jpg') center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem}
+.hero h1{font-family:'Playfair Display',serif;font-size:3.8rem;color:#c9a24d;letter-spacing:3px}
+.hero p{margin-top:1.5rem;font-size:1.2rem;max-width:700px}
+.btn{display:inline-block;margin-top:2rem;padding:.9rem 2.5rem;border:1px solid #c9a24d;color:#c9a24d;text-decoration:none;transition:.3s}
+.btn:hover{background:#c9a24d;color:#0b0b0b}
+
+section{padding:6rem 3rem;max-width:1300px;margin:auto}
+section h2{text-align:center;font-family:'Playfair Display',serif;font-size:2.6rem;margin-bottom:3rem;color:#c9a24d}
+
+.about{text-align:center;max-width:900px;margin:auto;font-size:1.05rem}
+
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2.5rem}
+.product{background:#111;border-radius:14px;overflow:hidden;transition:.4s}
+.product:hover{transform:translateY(-12px);box-shadow:0 25px 50px rgba(0,0,0,.8)}
+.product img{width:100%;height:260px;object-fit:cover}
+.product div{padding:1.8rem}
+.product h3{font-family:'Playfair Display',serif;color:#c9a24d;margin-bottom:.8rem}
+
+.contact{text-align:center;font-size:1.05rem}
+.contact strong{color:#c9a24d}
+
+footer{background:#050505;padding:2rem;text-align:center;border-top:1px solid #222;font-size:.9rem}
+
+.reveal{opacity:0;transform:translateY(60px);transition:1s ease}
+.reveal.show{opacity:1;transform:none}
+
+@media(max-width:768px){
+body{font-size:15px}
+nav{padding:0.8rem 1rem}
+nav img{height:42px}
+nav a{margin-left:0.8rem;font-size:14px}
+.hero{height:90vh;padding:1.5rem}
+.hero h1{font-size:2rem;letter-spacing:1.5px}
+.hero p{font-size:1rem}
+section{padding:4rem 1.2rem}
+section h2{font-size:2rem}
+.products{grid-template-columns:1fr}
+.product img{height:220px}
+.call-button{font-size:14px;padding:12px 16px}
+.whatsapp-button{width:50px;height:50px;font-size:22px}
+}
+nav{padding:1rem}
+nav a{margin-left:1rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<img src="ChatGPT Image Jan 11, 2026, 09_53_52 PM.png" alt="Sri Sai Naga Tea Traders Logo">
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<header id="home" class="hero">
+<div>
+<h1 class="reveal">SRI SAI NAGA TEA TRADERS</h1>
+<p class="reveal">Crafting Premium Teas & Coffees for Generations</p>
+<a href="#products" class="btn reveal">Explore Collection</a>
+</div>
+</header>
+
+<section id="about" class="reveal">
+<h2>Our Legacy</h2>
+<p class="about">Sri Sai Naga Tea Traders represents trust, tradition, and excellence. Our premium tea and coffee blends are sourced with care and crafted to deliver rich aroma, bold flavor, and consistent quality.</p>
+</section>
+
+<section id="products">
+<h2 class="reveal">Our Premium Products</h2>
+<div class="products">
+
+<div class="product reveal">
+<img src="ChatGPT Image Jan 11, 2026, 10_09_55 PM.png" alt="Finest Assam Tea">
+<div>
+<h3>Finest Assam Tea</h3>
+<p>Bold, brisk, and full-bodied Assam tea sourced from the finest estates.</p>
+</div>
+</div>
+
+<div class="product reveal">
+<img src="ChatGPT Image Jan 11, 2026, 10_10_03 PM.png" alt="Filter Coffee">
+<div>
+<h3>Filter Coffee</h3>
+<p>Traditional South Indian filter coffee with rich aroma and depth.</p>
+</div>
+</div>
+
+<div class="product reveal">
+<img src="ChatGPT Image Jan 11, 2026, 10_10_10 PM.png" alt="Premium Masala Tea">
+<div>
+<h3>Premium Masala Tea</h3>
+<p>Rich spices blended with premium tea leaves for a warming experience.</p>
+</div>
+</div>
+
+<div class="product reveal">
+<img src="tea.jpg" alt="Premium Tea">
+<div>
+<img src="ChatGPT Image Jan 11, 2026, 10_10_21 PM.png" alt="Premium Tea">
+<div>
+<h3>Premium Tea</h3>
+<p>Deep color, strong aroma, and consistent premium quality.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+
+
+<section id="contact" class="reveal">
+<h2>Contact Us</h2>
+<p class="contact">📞 <strong>Phone:</strong> 8897284187<br><br>✉️ <strong>Email:</strong> info@srisainagateatraders.com<br><br>📍 India</p>
+</section>
+
+<footer>© 2026 Sri Sai Naga Tea Traders. All Rights Reserved.</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+
+<a href="tel:8897284187" class="call-button">📞 Call Now</a>
+
+<style>
+.call-button{
+position:fixed;
+bottom:20px;
+right:20px;
+background:linear-gradient(135deg,#d4af37,#b8962e);
+color:#000;
+font-weight:600;
+padding:14px 20px;
+border-radius:50px;
+text-decoration:none;
+box-shadow:0 8px 25px rgba(212,175,55,0.4);
+z-index:9999;
+font-size:16px;
+transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+.call-button:hover{
+transform:translateY(-3px);
+box-shadow:0 12px 30px rgba(212,175,55,0.6);
+}
+@media(max-width:768px){
+.call-button{font-size:14px;padding:12px 16px;}
+}
+</style>
+
+<a href="https://wa.me/918897284187" class="whatsapp-button" target="_blank" aria-label="Chat on WhatsApp">
+<svg viewBox="0 0 32 32" width="26" height="26" fill="white" aria-hidden="true">
+<path d="M19.11 17.2c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.34-.81-.72-1.36-1.6-1.52-1.87-.16-.27-.02-.41.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47l-.52-.01c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.29 0 1.35.99 2.65 1.13 2.83.14.18 1.95 2.98 4.73 4.18.66.28 1.17.45 1.57.58.66.21 1.26.18 1.73.11.53-.08 1.6-.65 1.83-1.28.23-.63.23-1.17.16-1.28-.07-.11-.25-.18-.52-.32z"/>
+<path d="M16.02 3.2c-7.08 0-12.82 5.74-12.82 12.82 0 2.26.59 4.38 1.63 6.22L3.2 28.8l6.74-1.59a12.76 12.76 0 006.08 1.54h.01c7.08 0 12.82-5.74 12.82-12.82 0-3.43-1.34-6.65-3.77-9.08A12.75 12.75 0 0016.02 3.2zm0 23.06h-.01a10.3 10.3 0 01-5.26-1.45l-.38-.23-4 .95.99-3.9-.25-.4a10.31 10.31 0 01-1.61-5.55c0-5.68 4.62-10.3 10.31-10.3 2.75 0 5.33 1.07 7.27 3.01a10.23 10.23 0 013.03 7.29c0 5.68-4.62 10.3-10.31 10.3z"/>
+</svg>
+</a>
+
+<style>
+.whatsapp-button{
+position:fixed;
+bottom:90px;
+right:20px;
+background:#25D366;
+color:#fff;
+width:56px;
+height:56px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:26px;
+text-decoration:none;
+box-shadow:0 8px 25px rgba(37,211,102,0.5);
+z-index:9999;
+transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+.whatsapp-button:hover{
+transform:translateY(-3px);
+box-shadow:0 12px 30px rgba(37,211,102,0.7);
+}
+@media(max-width:768px){
+.whatsapp-button{width:50px;height:50px;font-size:22px;}
+}
+</style>
+
+</body>
+</html>
